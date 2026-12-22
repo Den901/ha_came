@@ -1,0 +1,22 @@
+{
+    "config": {
+        "abort": {
+            "single_instance_allowed": "Es ist nur eine Instanz zulässig."
+        },
+        "step": {
+            "user": {
+                "title": "Integration für CAME ETI/Domo",
+                "description": "Hilfe zur Einrichtung findest du unter https://github.com/lrzdeveloper/ha-came",
+                "data": {
+                    "host": "IP-Adresse des Hosts",
+                    "username": "Benutzername",
+                    "password": "Passwort",
+                    "token": "Zugriffstoken"
+                }
+            }
+        },
+        "error": {
+            "auth": "Host-IP, Benutzername, Passwort oder Token ist falsch."
+        }
+    }
+}
